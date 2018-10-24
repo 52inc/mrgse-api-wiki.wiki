@@ -8,12 +8,12 @@ To create a user you first need an [[organization|createOrganization]] to attach
 
 ```typescript
 const requestObj = (tokenID: string) => ({
-	method: 'post',
-	body: JSON.stringify(testUser),
-	headers: {
-		'Authorization': `Bearer ${tokenID}`,
-		'Content-Type': 'application/json'
-	},
+  method: 'post',
+  body: JSON.stringify(testUser),
+  headers: {
+    'Authorization': `Bearer ${tokenID}`,
+    'Content-Type': 'application/json'
+  }
 });
 
 ```
