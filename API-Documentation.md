@@ -2,11 +2,19 @@
 
 This wiki is for users integrating with MRGSE as administrators for their own organizations. All code examples are in TypeScript, but should be sufficient in showing general usage and object structures. 
 
+
 ## Authentication
 
 * [[Authenticating with Firebase.|authentication]]
 
-## HTTPS API Endpoints
+
+## General Queries (Public)
+
+* [[General Firestore database usage.|firestore]]
+
+
+## HTTPS API Endpoints (Private)
+
 * [[/createUser|createUser]] - Create a new user for an organization.
 * [[/createOrganization|createOrganization]] - Create a new organization.
 
