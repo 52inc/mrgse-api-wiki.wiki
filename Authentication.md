@@ -29,7 +29,7 @@ db.settings(settings);
 2. Using provided email and password you can sign in with Firebase SDK to retrieve your user `tokenID`.
 
 ```typescript
-authRef.signInWithEmailAndPassword(adminUser.email, adminUser.pass1)
+authRef.signInWithEmailAndPassword("your-email@example.com", "your-password")
   .then((result: UserCredential): Promise<any> => result.user.getIdToken())
 
 ```
