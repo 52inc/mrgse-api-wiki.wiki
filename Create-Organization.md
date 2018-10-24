@@ -11,7 +11,8 @@ To create an organization you can use the `/createOrganization` https endpoint.
 // Users use the passcode to join the organization while setting up.
 const testOrg = {
   name: 'Your New Organization',
-  passcode: '<PASSCODE>'
+  passcode: '<PASSCODE>',
+  logoUrl: 'https://photos.com/example' // Optional field for image of org logo.
 };
 
 // Helper function to build request data
