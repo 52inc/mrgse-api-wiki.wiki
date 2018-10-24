@@ -17,7 +17,7 @@ db.settings(settings);
 
 ```typescript
 
-// We can get references to the organizations collection.
+// We can save and use a reference to the organizations collection.
 const orgsRef: CollectionReference = db.collection('organizations');
 
 
