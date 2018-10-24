@@ -18,7 +18,7 @@ const config = {
 // Init firebase app
 firebase.initializeApp(config);
 
-// Auth object we can use elsewhere to login with credentials for greater permissions.
+// Auth object to use for login with credentials for tokenID.
 const authRef = firebase.auth();
 
 ```
