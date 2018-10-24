@@ -22,9 +22,11 @@ const assertAdminCanCreateOrgWithFlag = () => {
     },
   });
 
+  const apiBaseURL = "<PROJECT_ID>.firebaseapp.com";
+
   return authRef.signInWithEmailAndPassword(adminUser.email, adminUser.pass1)
     .then((result: UserCredential): Promise<any> => result.user.getIdToken())
-    .then((tokenID: string) => fetch(urlEndpoints.createOrgURL, requestObj(tokenID)))
+    .then((tokenID: string) => fetch(apiBaseURL.concat('/createOrgURL'), requestObj(tokenID)))
     .then(() => assert(assertion, true))
     .catch((err: FirebaseError) => assert(assertion, false))
 };
