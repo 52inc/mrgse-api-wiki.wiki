@@ -17,7 +17,7 @@ const config = {
 
 // Init firebase app
 firebase.initializeApp(config);
-export const authRef = firebase.auth();
+const authRef = firebase.auth();
 
 ```
 
