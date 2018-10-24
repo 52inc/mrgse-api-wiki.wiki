@@ -11,18 +11,11 @@ const config = {
     projectId: '<PROJECT_ID>',
     messagingSenderId: '<MESSAGE_ID>'
 };
-const settings = {
-    timestampsInSnapshots: true // Suppress DateTime warning in console...
-};
 
 
 // Init firebase app
 firebase.initializeApp(config);
 export const authRef = firebase.auth();
-export const db: Firestore = firebase.firestore();
-
-// Apply settings
-db.settings(settings);
 
 ```
 
