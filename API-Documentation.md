@@ -4,7 +4,7 @@ This wiki is for users integrating with MRGSE as administrators for their own or
 
 ## Authentication
 
-• Authenticating with Firebase.
+* [[Authenticating with Firebase.|authentication]]
 
 ## HTTPS API Endpoints
 * [[/createUser|createUser]] - Create a new user for an organization.
