@@ -17,6 +17,8 @@ const config = {
 
 // Init firebase app
 firebase.initializeApp(config);
+
+// Auth object we can use elsewhere to login with credentials for greater permissions.
 const authRef = firebase.auth();
 
 ```
