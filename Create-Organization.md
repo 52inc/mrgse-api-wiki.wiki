@@ -18,9 +18,7 @@ const requestObj = (tokenID: string) => ({
 
 const apiBaseURL = "<PROJECT_ID>.firebaseapp.com";
 
-authRef.signInWithEmailAndPassword(adminUser.email, adminUser.pass1)
-  .then((result: UserCredential): Promise<any> => result.user.getIdToken())
-  .then((tokenID: string) => fetch(apiBaseURL.concat('/createOrgURL'), requestObj(tokenID)))
+fetch(apiBaseURL.concat('/createOrgURL'), requestObj(tokenID))
   .then(() => assert(assertion, true))
   .catch((err: FirebaseError) => assert(assertion, false))
 };
