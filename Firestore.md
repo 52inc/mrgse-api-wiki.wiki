@@ -40,12 +40,12 @@ const assertAdminGetOwnOrgs = (orgsByPermission: IOrgsByPermission): Promise<voi
  * @returns {Promise<void>}
  */
 const assertAdminCanUpdateOwnOrgs = (orgsByPermission: IOrgsByPermission): Promise<void> => {
-	const assertion: string = 'MRL Admin can UPDATE own organizations:\n';
-	const randomNum: number = Math.floor(Math.random() * 9999) + 1000;
+    const assertion: string = 'MRL Admin can UPDATE own organizations:\n';
+    const randomNum: number = Math.floor(Math.random() * 9999) + 1000;
 
-	return orgsRef.doc(orgsByPermission.allowed[0]).update({ logoUrl: `http://random.com/${randomNum}` })
-		.then(() => assert(assertion, true))
-		.catch((err: FirebaseError) => assert(assertion, false));
+    return orgsRef.doc(orgsByPermission.allowed[0]).update({ logoUrl: `http://random.com/${randomNum}` })
+	.then(() => assert(assertion, true))
+	.catch((err: FirebaseError) => assert(assertion, false));
 };
 
 /**
@@ -54,11 +54,11 @@ const assertAdminCanUpdateOwnOrgs = (orgsByPermission: IOrgsByPermission): Promi
  * @returns {Promise<void>}
  */
 const assertAdminCanViewUsersOwnOrgs = (orgsByPermission: IOrgsByPermission): Promise<void> => {
-	const assertion: string = 'MRL admin can GET/LIST users in their own organizations:\n';
+    const assertion: string = 'MRL admin can GET/LIST users in their own organizations:\n';
 
-	return db.collection(`organizations/${orgsByPermission.allowed[0]}/users`).get()
-		.then((data: QuerySnapshot) => assert(assertion, true))
-		.catch((err: FirebaseError) => assert(assertion, false));
+    return db.collection(`organizations/${orgsByPermission.allowed[0]}/users`).get()
+	.then((data: QuerySnapshot) => assert(assertion, true))
+	.catch((err: FirebaseError) => assert(assertion, false));
 };
 
 
