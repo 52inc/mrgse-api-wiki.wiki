@@ -1,5 +1,7 @@
 ## Authentication
 
+### Initial Application Setup/Auth
+
 1. Initialize application with Firebase SDK and your configuration credentials.
 
 ```typescript
@@ -25,4 +27,15 @@ export const authRef = firebase.auth();
 authRef.signInWithEmailAndPassword("your-email@example.com", "your-password")
   .then((result: UserCredential): Promise<any> => result.user.getIdToken())
 
+```
+
+### HTTPS Endpoint Auth
+
+To authenticate with the exposed https endpoints you will need your user `tokenID`. To successfully call endpoints pass the `tokenID` in the `Authorization` header like so:
+
+```json
+const headers = {
+  'Authorization': `Bearer ${tokenID}`,
+  'Content-Type': 'application/json'
+},
 ```
