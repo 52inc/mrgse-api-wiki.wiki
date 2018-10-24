@@ -1,18 +1,18 @@
 ## Authentication
 
-Initialize application with Firebase SDK and your configuration credentials.
+1. Initialize application with Firebase SDK and your configuration credentials.
 
 ```typescript
 const config = {
-        apiKey: "<API_KEY>",
-        authDomain: "<PROJECT_ID>.firebaseapp.com",
-        databaseURL: "https://<DATABASE_NAME>.firebaseio.com",
-        storageBucket: "<BUCKET>.appspot.com",
-	projectId: '<PROJECT_ID>',
-	messagingSenderId: '<MESSAGE_ID>'
+    apiKey: "<API_KEY>",
+    authDomain: "<PROJECT_ID>.firebaseapp.com",
+    databaseURL: "https://<DATABASE_NAME>.firebaseio.com",
+    storageBucket: "<BUCKET>.appspot.com",
+    projectId: '<PROJECT_ID>',
+    messagingSenderId: '<MESSAGE_ID>'
 };
 const settings = {
-	timestampsInSnapshots: true // Suppress DateTime warning in console...
+    timestampsInSnapshots: true // Suppress DateTime warning in console...
 };
 
 
@@ -26,4 +26,10 @@ db.settings(settings);
 
 ```
 
-Using provided email and password you can sign in with Firebase SDK.
+2. Using provided email and password you can sign in with Firebase SDK to retrieve your user `tokenID`.
+
+```typescript
+authRef.signInWithEmailAndPassword(adminUser.email, adminUser.pass1)
+  .then((result: UserCredential): Promise<any> => result.user.getIdToken())
+
+```
