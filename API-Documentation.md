@@ -15,6 +15,6 @@ This wiki is for users integrating with MRGSE as administrators for their own or
 
 ## HTTPS API Endpoints (Private)
 
-* [[/createUser|createUser]] - Create a new user for an organization.
-* [[/createOrganization|createOrganization]] - Create a new organization.
+* [[/createUser|Create-User]] - Create a new user for an organization.
+* [[/createOrganization|Create-Organization]] - Create a new organization.
 
