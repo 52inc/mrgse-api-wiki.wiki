@@ -7,6 +7,14 @@ To create an organization you can use the `/createOrganization` https endpoint.
 (You can sign in with your email [[credentials to retrieve your tokenID|authentication]].)
 
 ```typescript
+// name and passcode fields required. 
+// Users use the passcode to join the organization while setting up.
+const testOrg = {
+  name: 'Your New Organization',
+  passcode: '<PASSCODE>'
+};
+
+// Helper function to build request data
 const requestObj = (tokenID: string) => ({
   method: 'post',
   body: JSON.stringify({ organization: testOrg }),
