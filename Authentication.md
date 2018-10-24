@@ -33,7 +33,7 @@ authRef.signInWithEmailAndPassword("your-email@example.com", "your-password")
 
 To authenticate with the exposed https endpoints you will need your user `tokenID`. To successfully call endpoints pass the `tokenID` in the `Authorization` header like so:
 
-```json
+```typescript
 const headers = {
   'Authorization': `Bearer ${tokenID}`,
   'Content-Type': 'application/json'
