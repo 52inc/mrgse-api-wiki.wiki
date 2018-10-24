@@ -1,6 +1,6 @@
 ## Info
 
-This wiki is for users integrating with MRGSE as administrators for their own organizations.
+This wiki is for users integrating with MRGSE as administrators for their own organizations. All code examples are in TypeScript, but should be sufficient in showing general usage and object structures. 
 
 ## Authentication
 
