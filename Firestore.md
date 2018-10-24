@@ -1,6 +1,6 @@
 ## Setup
 
-Once you have initialized the firebase app you can get a reference to the Firestore database which has general permissions granted.
+Once you have initialized the Firebase SDK you can get a reference to the Firestore database which has general permissions granted.
 
 ```typescript
 const settings = {
