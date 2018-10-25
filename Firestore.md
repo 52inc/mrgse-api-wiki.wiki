@@ -31,7 +31,7 @@ const orgVendors = await db.collection(`organizations/${organizationID}/vendors`
 const orgUpdated = await orgsRef.doc(organizationID).update({ logoUrl: `http://random.com/${randomNum}` });
 
 // MRL admin can GET/LIST users in their own organizations
-const orgUsers = await db.collection(`organizations/${testUser.organizationID}/users`).get();
+const orgUsers = await db.collection(`organizations/${organizationID}/users`).get();
 
 
 ```
