@@ -48,10 +48,12 @@ const headers = {
 To change password you will need to login with the Firebase SDK and call the proper method:
 
 ```typescript
-// Admin user can change own password
+// Get proper credentials
 const authRef = firebase.auth();
 const userCred: UserCredential = await authRef.signInWithEmailAndPassword("your-email@example.com", "your-password");
 const tokenID: string = await userCred.user.getIdToken();
+
+// Call update password method
 authRef.currentUser.updatePassword("your-new-password")
   .then(res => console.log('Password changed:', res));
 });
