@@ -8,12 +8,12 @@ This wiki is for users integrating with MRGSE as administrators for their own or
 * [[Authenticating with Firebase.|authentication]]
 
 
-## General Queries (Public)
+## General Admin Queries
 
 * [[General Firestore database usage.|firestore]]
 
 
-## HTTPS API Endpoints (Private)
+## HTTPS API Endpoints
 
 * [[/createUser|Create-User]] - Create a new user for an organization.
 * [[/createOrganization|Create-Organization]] - Create a new organization.
