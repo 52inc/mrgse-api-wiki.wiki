@@ -37,7 +37,7 @@ To authenticate with the exposed https endpoints you will need your user `tokenI
 
 ```typescript
 const headers = {
-  'Authorization': `Bearer ${tokenID}`,
+  'Authorization': 'Bearer <tokenID>',
   'Content-Type': 'application/json'
 },
 ```
@@ -48,9 +48,9 @@ To change password you will need to login with the Firebase SDK and call the pro
 
 ```typescript
 // Admin user can change own password
-authRef.signInWithEmailAndPassword("your-email@example.com", "your-password")
+authRef.signInWithEmailAndPassword("your-email@example.com", "your-current-password")
   .then((result: UserCredential): Promise<any> => {
-    return authRef.currentUser.updatePassword(userPass2)
+    return authRef.currentUser.updatePassword("your-new-password")
       .then(res => console.log('Password changed:', res));
 });
 
