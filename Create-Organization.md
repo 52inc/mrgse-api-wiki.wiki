@@ -10,13 +10,14 @@ const authRef = firebase.auth();
 const userCred: UserCredential = await authRef.signInWithEmailAndPassword("your-email@example.com", "your-password");
 const tokenID: string = await userCred.user.getIdToken();
 
-// 'name' and 'passcode' fields required. 
+
 // Users use the passcode to join the organization while setting up.
 const testOrg = {
-  name: 'Your New Organization',
-  passcode: '<PASSCODE>',
+  name: 'Your New Organization',        // required. 
+  passcode: '<PASSCODE>',               // required. 
   logoUrl: 'https://photos.com/example' // Optional field for image of org logo.
 };
+
 
 // Example request data
 const requestObj = {
@@ -28,7 +29,9 @@ const requestObj = {
   }
 };
 
+
 const apiBaseURL = "<PROJECT_ID>.firebaseapp.com";
+
 
 // Call the https endpoint
 fetch(apiBaseURL.concat('/createOrgURL'), requestObj)
