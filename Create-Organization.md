@@ -4,8 +4,6 @@ To create an organization you can use the `/createOrganization` https endpoint.
 
 ## Example
 
-(You can sign in with your email [[credentials to retrieve your tokenID|authentication]].)
-
 ```typescript
 // Authenticate as admin
 const authRef = firebase.auth();
