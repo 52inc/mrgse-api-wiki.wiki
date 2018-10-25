@@ -26,8 +26,8 @@ const authRef = firebase.auth();
 2. Using provided email and password you can sign in with Firebase SDK to retrieve your user `tokenID`.
 
 ```typescript
-authRef.signInWithEmailAndPassword("your-email@example.com", "your-password")
-  .then((result: UserCredential): Promise<any> => result.user.getIdToken())
+const userCred: UserCredential = authRef.signInWithEmailAndPassword("your-email@example.com", "your-password");
+const tokenID: string = await userCred.user.getIdToken();
 
 ```
 
