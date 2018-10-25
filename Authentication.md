@@ -26,6 +26,7 @@ const authRef = firebase.auth();
 2. Using provided email and password you can sign in with Firebase SDK to retrieve your user `tokenID`.
 
 ```typescript
+const authRef = firebase.auth();
 const userCred: UserCredential = await authRef.signInWithEmailAndPassword("your-email@example.com", "your-password");
 const tokenID: string = await userCred.user.getIdToken();
 
@@ -48,10 +49,11 @@ To change password you will need to login with the Firebase SDK and call the pro
 
 ```typescript
 // Admin user can change own password
-authRef.signInWithEmailAndPassword("your-email@example.com", "your-current-password")
-  .then((result: UserCredential): Promise<any> => {
-    return authRef.currentUser.updatePassword("your-new-password")
-      .then(res => console.log('Password changed:', res));
+const authRef = firebase.auth();
+const userCred: UserCredential = await authRef.signInWithEmailAndPassword("your-email@example.com", "your-password");
+const tokenID: string = await userCred.user.getIdToken();
+authRef.currentUser.updatePassword("your-new-password")
+  .then(res => console.log('Password changed:', res));
 });
 
 ```
