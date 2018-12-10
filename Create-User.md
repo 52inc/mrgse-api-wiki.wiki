@@ -30,7 +30,8 @@ const requestObj = {
 };
 
 
-const apiBaseURL = "<PROJECT_ID>.firebaseapp.com";
+// URL For triggering http cloud functions
+const apiBaseURL = "https://us-central1-mrg-production-8813d.cloudfunctions.net";
 
 
 // Call the https endpoint
