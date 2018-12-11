@@ -35,7 +35,7 @@ const apiBaseURL = "https://us-central1-mrg-production-8813d.cloudfunctions.net"
 
 
 // Call the https endpoint
-fetch(apiBaseURL.concat('/createOrgURL'), requestObj)
+fetch(apiBaseURL.concat('/createOrganization'), requestObj)
   .then((response) => console.log(response))
   .catch((err: FirebaseError) => console.log(err));
   // response ex. { orgId: "SdfsLS234jsdo3Sl30" }
