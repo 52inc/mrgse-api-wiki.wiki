@@ -38,5 +38,6 @@ const apiBaseURL = "https://us-central1-mrg-production-8813d.cloudfunctions.net"
 fetch(apiBaseURL.concat('/createOrgURL'), requestObj)
   .then((response) => console.log(response))
   .catch((err: FirebaseError) => console.log(err));
+// response ex. { orgId: "HD324kjsfUSl34" }
 
 ```
