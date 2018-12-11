@@ -1,6 +1,6 @@
 ## Create User
 
-To create a user you first need an [[organization|Create-Organization]] to attach them to. Once you have an organization ID you can use your firebase user tokenID to send an authenticated to the `/createUser` endpoint. 
+To create a user you first need an [[organization|Create-Organization]] to attach them to. Once you have an organization ID you can use your firebase user tokenID to send an authenticated request to the `/createUser` endpoint. 
 
 ## Example
 
