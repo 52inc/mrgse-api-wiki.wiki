@@ -37,6 +37,7 @@ const apiBaseURL = "https://us-central1-mrg-production-8813d.cloudfunctions.net"
 // Call the https endpoint
 fetch(apiBaseURL.concat('/createUser'),tokenID)
   .then((res) => res.json())
-  .then((json) => console.log(json));
+  .then((json) => console.log(json)); 
+// response ex. { userId: "HD324kjsfUSl34" }
 
 ```
