@@ -17,6 +17,6 @@ This wiki is for users integrating with MRGSE as administrators for their own or
 
 Some administrative functions require owner level of permission. These are exposed with cloud functions as https endpoints.
 
-* [[/organizations|Organizations]]
-* [[/users|Users]]
+* [[Organizations|Organizations]]
+* [[Users|Users]]
 
