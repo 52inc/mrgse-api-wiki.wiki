@@ -13,9 +13,10 @@ const tokenID: string = await userCred.user.getIdToken();
 
 // Users use the passcode to join the organization while setting up.
 const testOrg = {
-  name: 'Your New Organization',        // required. 
-  passcode: '<PASSCODE>',               // required. 
-  logoUrl: 'https://photos.com/example' // Optional field for image of org logo.
+  id: "SOME_CUSTOM_ORG_ID",              // optional
+  logoUrl: 'https://photos.com/example', // optional.
+  name: 'Your New Organization',         // required. 
+  passcode: '<PASSCODE>'                 // required. 
 };
 
 
@@ -38,6 +39,6 @@ const apiBaseURL = "https://us-central1-mrg-production-8813d.cloudfunctions.net"
 fetch(apiBaseURL.concat('/createOrganization'), requestObj)
   .then((response) => console.log(response))
   .catch((err: FirebaseError) => console.log(err));
-  // response ex. { orgId: "SdfsLS234jsdo3Sl30" }
+  // response ex. { id: "SdfsLS234jsdo3Sl30" }
 
 ```
