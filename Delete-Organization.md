@@ -2,6 +2,8 @@
 
 To delete an organization you can use the `/deleteOrganization` https endpoint.
 
+_**NOTE: This cannot be undone**_
+
 ## Example
 
 ```typescript
