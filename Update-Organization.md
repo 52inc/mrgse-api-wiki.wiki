@@ -11,7 +11,7 @@ const userCred: UserCredential = await authRef.signInWithEmailAndPassword("your-
 const tokenID: string = await userCred.user.getIdToken();
 
 
-const updateData = {
+const updateOrgData = {
   id: "SOME_CUSTOM_ORG_ID", // required - id of org to update
   logoUrl: 'NEW_URL',       // optional.
   name: 'NEW_NAME',         // optional. 
@@ -22,7 +22,7 @@ const updateData = {
 // Example request data
 const requestObj = {
   method: 'post',
-  body: JSON.stringify(updateData),
+  body: JSON.stringify(updateOrgData),
   headers: {
     'Authorization': `Bearer ${tokenID}`,
     'Content-Type': 'application/json'
