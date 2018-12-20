@@ -17,6 +17,6 @@ This wiki is for users integrating with MRGSE as administrators for their own or
 
 Some administrative functions require owner level of permission. These are exposed with cloud functions as https endpoints.
 
-* [[/createUser|Create-User]] - Create a new user for an organization.
-* [[/createOrganization|Create-Organization]] - Create a new organization.
+* [[/organizations|Organizations]]
+* [[/users|Users]]
 
