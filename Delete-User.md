@@ -29,7 +29,7 @@ const apiBaseURL = "https://us-central1-mrg-production-8813d.cloudfunctions.net"
 
 
 // Call the https endpoint
-fetch(apiBaseURL.concat('/deleteUser'),tokenID)
+fetch(apiBaseURL.concat('/deleteUser'), requestObj)
   .then((res) => res.json())
   .then((json) => console.log(json)); 
   // response ex. { id: "HD324kjsfUSl34" }
